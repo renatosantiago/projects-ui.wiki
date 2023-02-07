@@ -17,3 +17,8 @@
 
 ### Tela edição do projeto
 ![Captura de Tela 2023-02-07 às 18 04 49](https://user-images.githubusercontent.com/3075542/217368053-3c9fba8c-1b1f-4443-8165-57ba7018df49.png)
+
+***
+
+### Tela cadastro de integrantes do projeto
+![Captura de Tela 2023-02-07 às 16 28 26](https://user-images.githubusercontent.com/3075542/217368283-b3cce887-a23c-45b3-a904-a4bc8367ef64.png)
